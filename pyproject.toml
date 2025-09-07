@@ -1,0 +1,19 @@
+[project]
+name = "pipecat-app"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "aiortc>=1.13.0",
+    "aiosqlite>=0.21.0",
+    "cartesia>=2.0.6",
+    "daily-python>=0.19.8",
+    "deepgram-sdk>=4.8.1",
+    "fastapi>=0.116.1",
+    "onnxruntime>=1.22.1",
+    "opencv-python>=4.12.0.88",
+    "opentelemetry-exporter-otlp>=1.36.0",
+    "opentelemetry-sdk>=1.36.0",
+    "pipecat-ai[cartesia,elevenlabs,google,runner,tracing]>=0.0.82",
+    "python-dotenv>=1.1.1",
+    "websockets<15.0",
+]

@@ -1,0 +1,13 @@
+venv/
+poppler-25.07.0/
+pdf/
+pdf_images/
+vectorDB/
+__pycache__/
+.venv/
+.vscode/
+.env
+*.db
+*.json
+.DS_Store
+__pycache__/
